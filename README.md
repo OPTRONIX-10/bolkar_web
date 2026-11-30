@@ -9,6 +9,11 @@ speaking. Block office officials use it to publish schemes and review applicatio
 | Citizen app (Flutter) | https://github.com/OPTRONIX-10/bolkar_mobile |
 | **Officials' dashboard (this one)** | https://github.com/OPTRONIX-10/bolkar_web |
 
+## Run everything with Docker
+
+The [submission repository](https://github.com/OPTRONIX-10/scaler-x-whisperflow-hack) starts the backend, citizen app
+and dashboard with `docker compose up --build`, at http://localhost:3000. No keys are needed.
+
 ## Run
 
 Needs Node.js 22.12 or newer. Start the [backend](https://github.com/OPTRONIX-10/bolkar_backend) first.
@@ -22,7 +27,7 @@ npm run dev
 
 Open http://localhost:5173 and enter the demo access code `block-office-demo`.
 
-To use another backend, set `VITE_API_URL` (default `http://localhost:8000`) and add this site's origin to the
+To use another backend, copy `.env.example` to `.env` and set `VITE_API_URL` (default `http://localhost:8000`) and add this site's origin to the
 backend's `BOLKAR_CORS_ORIGINS`.
 
 ## Features
